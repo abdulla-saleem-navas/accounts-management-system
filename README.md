@@ -1,15 +1,25 @@
-# Accounts Management System
+# Company Accounts Management System
 
-A planned project by Abdulla Saleem for managing accounts and related records in an organized way.
+A company accounts management application built by Abdulla Saleem using Python and CustomTkinter.
 
-## Status
+## About the project
 
-This repository currently contains documentation only. No code has been added yet, and no features are implemented or claimed.
+This desktop application helps manage company accounts, storing account data in CSV files. It includes secure password handling using SHA-256 hashing and visualizes profit through charts.
 
-## Planned scope
+## Key features
 
-- Recording and organizing account information
-- Tracking balances and transactions
-- Producing clear summaries of account activity
+- Company accounts management through a CustomTkinter desktop interface
+- CSV-based data storage
+- SHA-256 password hashing for secure login credentials
+- Profit chart visualization
 
-These are goals for future work, not completed functionality. Code will be added here as the project is developed.
+## Technologies
+
+- Python
+- CustomTkinter
+- CSV
+- SHA-256 hashing
+
+## Project report
+
+The project report PDF is included in this repository.
